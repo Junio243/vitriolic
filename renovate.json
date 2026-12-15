@@ -3,6 +3,13 @@
   "extends": [
     "config:recommended"
   ],
+  "ignorePresets": [
+    "group:monorepos",
+    "group:recommended"
+  ],
+  "labels": [
+    "dependencies"
+  ],
   "enabledManagers": [
     "github-actions",
     "pep621"
